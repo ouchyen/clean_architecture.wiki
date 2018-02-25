@@ -3,7 +3,12 @@ Welcome to the clean_architecture wiki!
 
 [[Section 3. 設計原則|SECTION-3-Design-Principles]]
 
-[[Chapter 7. SRP單一功能原則:|c7-srp]]
-SOLID
+[[Chapter 7. SRP單一功能原則:|Chapter7-SRP:-單一功能原則]]
 
-一個好的軟體系統會從無瑕的程式碼開始。你可以說如果磚塊的品質不好，建築物的架構再好也沒用，但另一方面，用品質很好的磚塊也是能蓋出搖搖欲墜的建築物。這正是我們會需要SOLID原則的地方
+[[Chapter 8. OCP開閉原則:|Chapter8-OCP]]
+
+[[Chapter 9. LIP單一功能原則:|Chapter9-LIP]]
+
+[[Chapter 10. I單一功能原則:|Chapter10-ISP]]
+
+[[Chapter 11. DIP單一功能原則:|Chapter11-DIP]]
