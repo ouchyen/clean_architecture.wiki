@@ -21,7 +21,13 @@ SOLID原則的歷史已經有一段時間了，我從八零年代晚期開始把
 接下來的章節會更仔細的描述每一個原則，這邊看到的是這些原則的執行摘要：
 * SRP: [單一功能原則](https://zh.wikipedia.org/wiki/%E5%8D%95%E4%B8%80%E5%8A%9F%E8%83%BD%E5%8E%9F%E5%88%99)(The Single Responsibility Principle )
 
-做為一個康威法則的必然結果：一個軟體系統最好的架構是被使用該系統的組織的社交結構高度影響，所以每個軟體模塊只會有一而且是唯一個原因去改變它。
+做為一個康威法則的必然結果：一個軟體系統最好的架構是Barbara Liskov被使用該系統的組織的社交結構高度影響，所以每個軟體模塊只會有一而且是唯一個原因去改變它。
 * OCP: [開閉原則](https://zh.wikipedia.org/wiki/%E5%BC%80%E9%97%AD%E5%8E%9F%E5%88%99)(The Open-Closed Principle)
 
-Betrand Meyer 在1980年代使得這個原則出名。這要原則的精隨就是使得軟體系統容易被變更。
+Betrand Meyer 在1980年代使得這個原則出名。這要原則的精隨就是使得軟體系統容易被變更。軟體系統必須被設計成能夠允許系統行為可以由新加的程式碼改變而不是透過更改現有的程式碼。
+
+* LSP: [里氏替換原則](https://zh.wikipedia.org/wiki/%E9%87%8C%E6%B0%8F%E6%9B%BF%E6%8D%A2%E5%8E%9F%E5%88%99)(The Liskov Substitution principle)
+
+Barbara Liskov 於1988年對子型別最有名的定義。簡單來說，這個原則在說明從可替換的部分開始建立一個軟體系統，這些部分須遵守合約讓他們能夠被彼此互相替換。
+
+*ISP： [接口隔離原則](https://zh.wikipedia.org/wiki/%E6%8E%A5%E5%8F%A3%E9%9A%94%E7%A6%BB%E5%8E%9F%E5%88%99) (The Interface Segregation Principle)
