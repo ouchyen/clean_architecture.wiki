@@ -3,7 +3,7 @@ Welcome to the clean_architecture wiki!
 
 [[Section 3. 設計原則|SECTION-3-Design-Principles]]
 
-* [[Chapter 7. SRP單一功能原則:|Chapter7-SRP:-單一功能原則]]
+* [[Chapter 7. SRP單一功能原則:|Chapter7-SRP]]
 
 * [[Chapter 8. OCP開閉原則:|Chapter8-OCP]]
 
