@@ -1,7 +1,7 @@
 Welcome to the clean_architecture wiki!
 
 
-[[Section 3. 設計原則|s3-design_principles]]
+[[Section 3. 設計原則|SECTION-3-Design-Principles]]
 
 [[Chapter 7. SRP單一功能原則:|c7-srp]]
 SOLID
