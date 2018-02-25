@@ -18,3 +18,5 @@ SOLID原則的歷史已經有一段時間了，我從八零年代晚期開始把
 
 在大約2004年左右，Michael Feathers 寄了一個郵件給我如果我重新安排這些原則的順序，這些原則的第一個字母就會組成SOLID，這就是SOLID原則的誕生。
 
+接下來的章節會更仔細的描述每一個原則，這邊看到的是這些原則的執行摘要：
+* SRP: [單一功能原則](https://zh.wikipedia.org/wiki/%E5%8D%95%E4%B8%80%E5%8A%9F%E8%83%BD%E5%8E%9F%E5%88%99)(The Single Responsibility Principle )
